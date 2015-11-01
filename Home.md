@@ -17,4 +17,5 @@ The administraition my little single board PC inter alia as a webcam
 
 Nagios and NAS server is used
 ## What's Raspinasi
-serves to integrate its hard drive in his system
+serves to integrate its hard drive in his system.
+Use may services such as seefile or ownCloud embed.

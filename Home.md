@@ -1,8 +1,15 @@
-# **Welcome to the raspinasi wiki!**
+# **Welcome to the Raspinasi Wiki!**
 
-Remote-Repository 
+>                                      _      _                      _ 
+>                                     | |    (_)                    (_)
+>             ____  ____   ___  ____  | | _   _  ____    ____   ___  _ 
+>            / ___)/ _  | /___)|  _ \ | || \ | ||  _ \  / _  | /___)| |
+>           | |   ( ( | ||___ || | | || |_) )| || | | |( ( | ||___ || |
+>           |_|    \_||_|(___/ | ||_/ |____/ |_||_| |_| \_||_|(___/ |_|
+>                              |_|                                     
 
-## About raspinasi:
+## About Raspinasi:
+
 Hello this is my remote repository
 
 Main I deal with Raspberry Pi
